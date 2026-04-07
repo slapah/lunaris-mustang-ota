@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Custom OTA server URL pointing to this repo -->
+    <string name="updater_server_url" translatable="false">https://raw.githubusercontent.com/slapah/lunaris-mustang-ota/main/builds/{device}.json</string>
+</resources>
